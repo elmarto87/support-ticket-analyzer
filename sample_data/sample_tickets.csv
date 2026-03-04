@@ -1,0 +1,51 @@
+id,date,subject,body,priority
+T001,2025-10-03,Cannot log in after password reset,"I reset my password but the confirmation email never arrived. I tried 3 times. My account is now locked.",high
+T002,2025-10-04,Export to CSV is missing columns,"When I export my data to CSV the custom fields are missing. This is blocking our monthly reporting.",high
+T003,2025-10-05,Dashboard loads very slowly,"The main dashboard takes 15-20 seconds to load. Other pages are fine. Started after the last update.",medium
+T004,2025-10-06,Bulk delete not working,"I select all items and click delete but nothing happens. No error message either.",high
+T005,2025-10-07,Billing invoice shows wrong amount,"My invoice for October shows $299 but I am on the $99 plan. Please correct this.",high
+T006,2025-10-08,Search doesn't find recent items,"When I search for something I created yesterday it doesn't show up. Older items appear fine.",medium
+T007,2025-10-09,Can we add a dark mode?,"Would love a dark mode option. Eyes get tired when working late. Many competitors have this already.",low
+T008,2025-10-10,Two-factor auth codes not arriving,"The SMS code for 2FA stopped arriving. My colleague has the same issue. We are blocked from logging in.",high
+T009,2025-10-11,Need API rate limit increase,"We are hitting the 1000 req/min limit. Can we get an enterprise rate limit? Happy to pay more.",medium
+T010,2025-10-12,Notification emails going to spam,"All notification emails end up in spam. Our IT team says the domain isn't on their safe sender list.",medium
+T011,2025-10-13,Mobile app crashes on startup,"The iOS app crashes immediately after the splash screen since the 2.4.1 update. iPhone 14 Pro.",high
+T012,2025-10-14,Report filters reset after saving,"I set filters on a report, save it, then the next day the filters are gone. Happens every time.",medium
+T013,2025-10-15,Cannot add more than 5 team members,"We need to add a 6th member but the UI shows an error. We are on the Business plan which says unlimited.",high
+T014,2025-10-16,Data sync delay with Salesforce,"Our Salesforce integration has a 6-8 hour delay. We expected near real-time as advertised.",high
+T015,2025-10-17,Would like folder/tag organization,"Hard to find old projects. Would be great to have folders or tags to organize everything.",low
+T016,2025-10-18,Password reset link expired instantly,"The password reset link expires before I can click it. Copied it immediately and still got expired error.",high
+T017,2025-10-19,Charts not rendering in Firefox,"All charts on the analytics page are blank in Firefox 118. Chrome works fine.",medium
+T018,2025-10-20,Confused by the new navigation menu,"After the redesign I cannot find the Settings page. The old layout was more intuitive.",medium
+T019,2025-10-21,Accidentally deleted a project - can it be recovered?,"I deleted a project by mistake. Is there an undo or recycle bin? Cannot find any recovery option.",high
+T020,2025-10-22,Add keyboard shortcuts please,"Power users would really benefit from keyboard shortcuts for common actions. Would save a lot of time.",low
+T021,2025-10-23,SSO login fails for some users,"About 20% of our team cannot log in via SSO. The other 80% are fine. No clear pattern.",high
+T022,2025-10-24,CSV import ignores blank fields,"When I import a CSV with blank fields the system fills them with the previous row's value.",high
+T023,2025-10-25,Subscription upgrade not reflecting,"I upgraded from Starter to Business 3 days ago. The features still show as locked.",high
+T024,2025-10-26,Slow performance on large datasets,"Queries with more than 10k rows take over 2 minutes. We work with 50k+ rows regularly.",high
+T025,2025-10-27,Email notifications send duplicates,"I receive 2-3 copies of every notification email. Inbox is getting flooded.",medium
+T026,2025-10-28,Need GDPR data export option,"We need to export all data for a GDPR request. Cannot find how to do a full account data export.",high
+T027,2025-10-29,Date picker does not respect locale,"The date picker shows MM/DD/YYYY but we are in Europe and need DD/MM/YYYY.",medium
+T028,2025-10-30,Webhook payloads have changed format,"Our webhooks broke after your last release. The payload JSON structure changed without notice.",high
+T029,2025-10-31,Add Zapier integration please,"We use Zapier for automation. A native integration would save us a lot of manual work.",low
+T030,2025-11-01,Account got charged twice this month,"Two identical charges appeared on my card on Nov 1st. Need a refund for the duplicate.",high
+T031,2025-11-02,Cannot change account email address,"The option to change email is greyed out in profile settings. I need to update to my new work email.",medium
+T032,2025-11-03,Search results order seems random,"Search results don't seem to be ordered by relevance or date. Hard to find what I am looking for.",medium
+T033,2025-11-04,Onboarding checklist never completes,"I have done all the steps in the onboarding checklist but it still shows 4/5. The last step won't tick.",low
+T034,2025-11-05,Mobile push notifications stopped working,"Push notifications worked fine before. Since last week I stopped receiving them on Android.",medium
+T035,2025-11-06,Need bulk export for all records,"We need to export our full database monthly. The current export only does 500 rows at a time.",high
+T036,2025-11-07,Dashboard widgets not saving layout,"I rearrange the dashboard widgets but they reset to default every time I refresh.",medium
+T037,2025-11-08,Integration with HubSpot not syncing contacts,"HubSpot contacts stopped syncing 5 days ago. The integration shows connected but no data is flowing.",high
+T038,2025-11-09,Confusing error message on upload,"When I upload a file over 10MB I get error code E_4021. What does this mean? How do I fix it?",medium
+T039,2025-11-10,Request: comment threads on records,"Would be great to have threaded comments on records so the team can discuss without leaving the app.",low
+T040,2025-11-11,Two accounts merged without permission,"I logged in and found my personal and work accounts were merged. I never requested this.",high
+T041,2025-11-12,Loading spinner never stops on reports page,"The reports page shows a spinner forever. I have waited 10 minutes. Nothing loads.",high
+T042,2025-11-13,Cannot revoke API key,"The revoke button on API keys does nothing. I need to rotate a compromised key urgently.",high
+T043,2025-11-14,Time zone shown incorrectly,"All timestamps show in UTC even though I set my timezone to EST in profile settings.",medium
+T044,2025-11-15,Invite link for team member expired too quickly,"The team invite link expired after 1 hour. Colleague was in a meeting and missed it.",medium
+T045,2025-11-16,Would like CSV template for imports,"An import CSV template with headers and example rows would help avoid format errors.",low
+T046,2025-11-17,App logs me out every 30 minutes,"I get logged out constantly which breaks my workflow. Session should last at least a full workday.",medium
+T047,2025-11-18,Audit log missing delete events,"I checked the audit log and delete actions are not recorded. This is a compliance requirement for us.",high
+T048,2025-11-19,Cannot filter by custom fields in reports,"Custom fields appear in the data view but are not available as filter options in the reports builder.",medium
+T049,2025-11-20,Broken image thumbnails after upload,"After uploading images the thumbnails show a broken icon. Full-size images open fine via direct link.",medium
+T050,2025-11-21,Need role-based permissions for teams,"Currently everyone on the team has admin access. We need read-only and editor roles.",high
